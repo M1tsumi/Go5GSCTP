@@ -1,0 +1,10 @@
+{
+  "mode": "server",
+  "network": "sctp",
+  "local_addrs": ["127.0.0.1"],
+  "port": 38412,
+  "num_ostreams": 10,
+  "num_istreams": 10,
+  "ngap_ppid": 60,
+  "partial_reliability": {"enabled": false, "ttl": "0s"}
+}
